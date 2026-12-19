@@ -1,7 +1,7 @@
 {
- "name": "AngelBoB_localePL_1.0",
+ "name": "AngelBoB_localePL",
   "version": "0.1.0",
-  "title": "AngelBoB_localePL_1.0",
+  "title": "AngelBoB_localePL",
   "author": "Owicz",
   "factorio_version": "2.1",
   "dependencies": ["base >= 2.1.0", "?AngelBob"]
